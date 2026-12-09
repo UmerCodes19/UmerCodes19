@@ -18,44 +18,75 @@
 
 ### Selected Work
 
-<a href="https://github.com/UmerCodes19/OffCourse">
-  <img src="./assets/logo-offcourse.svg" height="48" alt="OffCourse" />
-</a>
+<h4>
+  <a href="https://github.com/UmerCodes19/OffCourse">
+    <img src="./assets/logo-offcourse.svg" height="28" align="absmiddle" alt="OffCourse logo" />&nbsp;&nbsp;OffCourse
+  </a>
+</h4>
 
 Local-first digital study journal that ingests PDFs, Word/PowerPoint documents, and web articles into a `better-sqlite3` + `sqlite-vec` vector store managed with Drizzle ORM. Supports cited RAG inquiry, dedicated studio windows for quizzes, `@xyflow/react` mind maps, and Anki `.apkg` export, with Electron `safeStorage`-encrypted provider keys and offline Ollama support.
 
 <sub><code>Electron 39</code> &middot; <code>React 19</code> &middot; <code>TypeScript</code> &middot; <code>sqlite-vec</code> &middot; <code>Drizzle ORM</code> &middot; <code>Vercel AI SDK</code> &middot; <code>Ollama</code></sub>
 
-<br /><br />
+<br />
 
-<a href="https://github.com/UmerCodes19/QueryTalk">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-querytalk-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-querytalk-light.svg" />
-    <img src="./assets/logo-querytalk-light.svg" height="40" alt="QueryTalk" />
-  </picture>
-</a>
+<h4>
+  <a href="https://github.com/UmerCodes19/QueryTalk">
+    <img src="./assets/logo-querytalk.svg" height="28" align="absmiddle" alt="QueryTalk logo" />&nbsp;&nbsp;QueryTalk
+  </a>
+</h4>
 
 Local-first natural-language-to-SQL agent that translates plain-English questions into validated `SELECT` queries, explains its reasoning, and renders results as sortable tables and Recharts visualizations. Enforces multi-layer read-only guardrails—intent pre-checks, `sqlglot` AST parsing, stacked-statement rejection, `?mode=ro` SQLite, and row/timeout caps—across SQLite, PostgreSQL, and MySQL.
 
 <sub><code>FastAPI</code> &middot; <code>React 19</code> &middot; <code>sqlglot</code> &middot; <code>SQLAlchemy</code> &middot; <code>CodeMirror</code> &middot; <code>Ollama</code> &middot; <code>Docker</code></sub>
 
-<br /><br />
+<br />
 
-#### [DeepDive](https://github.com/UmerCodes19/DeepDive)
+<h4>
+  <a href="https://github.com/UmerCodes19/DeepDive">
+    <img src="./assets/logo-deepdive.svg" height="28" align="absmiddle" alt="DeepDive logo" />&nbsp;&nbsp;DeepDive
+  </a>
+</h4>
+
 Grounded research synthesis assistant pairing academic literature search (arXiv, Semantic Scholar) with live web search (Tavily, Serper) to stream cited reports over Server-Sent Events. Enforces server-side search budgets, `RobotsChecker` compliance, per-domain rate limiting, and `sanitize_citations` verification across Gemini, OpenAI, and Ollama.
 
 <sub><code>FastAPI</code> &middot; <code>Next.js 16</code> &middot; <code>TypeScript</code> &middot; <code>SSE</code> &middot; <code>Pydantic</code> &middot; <code>Ollama</code></sub>
 
-<br /><br />
+<br />
 
-<a href="https://github.com/UmerCodes19/Trace">
-  <img src="./assets/logo-trace.png" height="48" alt="Trace" />
-</a>
+<h4>
+  <a href="https://github.com/UmerCodes19/Trace">
+    <img src="./assets/logo-trace.png" height="28" align="absmiddle" alt="Trace logo" />&nbsp;&nbsp;Trace
+  </a>
+</h4>
 
 Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile app, an Express 5 REST API, a Next.js 16 web portal, and a `discord.js` v14 bot. Combines Firebase Authentication, Gemini-assisted item matching, Cloudinary media hosting, Supabase persistence, and QR/`otplib` handover verification. &mdash; [Live Portal](https://trace-landing-omega.vercel.app)
 
 <sub><code>Flutter</code> &middot; <code>Express 5</code> &middot; <code>Next.js 16</code> &middot; <code>Supabase</code> &middot; <code>Firebase</code> &middot; <code>Gemini AI</code></sub>
+
+<br />
+
+<h4>
+  <a href="https://github.com/maria-khan-khushk/smart_namaz_companion">
+    <img src="./assets/logo-awwab.png" height="28" align="absmiddle" alt="Awwab logo" />&nbsp;&nbsp;Awwab (Smart Namaz Companion)
+  </a>
+</h4>
+
+Cross-platform Flutter prayer companion featuring Aladhan GPS prayer-time sync, Hijri calendar, magnetometer Qibla compass, streak heatmap, interactive Azan notifications (`android_alarm_manager_plus`), adaptive gesture Tasbih (tap, shake, proximity), and full English/Urdu RTL localization.
+
+<sub><code>Flutter</code> &middot; <code>Dart</code> &middot; <code>Provider</code> &middot; <code>Aladhan API</code> &middot; <code>Geolocator</code> &middot; <code>Sensors</code></sub>
+
+<br />
+
+<h4>
+  <a href="https://github.com/UmerCodes19/adhura">
+    <img src="./assets/logo-adhura.png" height="28" align="absmiddle" alt="adhura logo" />&nbsp;&nbsp;adhura
+  </a>
+</h4>
+
+Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and IndexedDB task manager with an OpenRouter context-aware AI assistant, geolocation weather/rain-glass overlays, time-of-day wallpapers, and a `p5.js` / `Tone.js` reactive audio visualizer.
+
+<sub><code>React 19</code> &middot; <code>Vite</code> &middot; <code>Firebase</code> &middot; <code>IndexedDB</code> &middot; <code>Three.js</code> &middot; <code>p5.js</code> &middot; <code>OpenRouter</code></sub>
 
 ---
 
