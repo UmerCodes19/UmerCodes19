@@ -136,8 +136,8 @@ Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and
 ### Connect
 
 <div align="center">
-  <a href="./assets/Muhammad_Umer_Qureshi_-_CV.pdf">
-    <img src="./assets/poses/10_envelope.png" width="185" alt="View my resume" />
+  <a href="https://github.com/UmerCodes19/UmerCodes19/raw/main/assets/Muhammad_Umer_Qureshi_-_CV.pdf">
+    <img src="./assets/poses/10_envelope.png" width="185" alt="Download my resume" />
   </a>
   <br /><br />
   <a href="https://muhammadumerqureshi.vercel.app">
