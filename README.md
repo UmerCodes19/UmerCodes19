@@ -132,7 +132,7 @@ Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and
 ### Connect
 
 <div align="center">
-  <img src="./assets/poses/05_pointing_you.png" width="185" alt="Let's connect!" />
+  <img src="./assets/poses/10_envelope.png" width="185" alt="Let's connect!" />
   <br /><br />
   <a href="https://muhammadumerqureshi.vercel.app">
     <img src="./assets/btn-portfolio.svg" alt="Portfolio: muhammadumerqureshi.vercel.app" />
