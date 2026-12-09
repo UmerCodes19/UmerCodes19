@@ -7,6 +7,8 @@
 
   <br />
 
+  <img src="./assets/poses/02_peeking.png" width="185" alt="Peeking over terminal" />
+  <br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
@@ -68,7 +70,7 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
 
 <h4>
   <a href="https://github.com/maria-khan-khushk/smart_namaz_companion">
-    <img src="./assets/logo-awwab.png" height="28" align="absmiddle" alt="Awwab logo" />&nbsp;&nbsp;Awwab 
+    <img src="./assets/logo-awwab.png" height="28" align="absmiddle" alt="Awwab logo" />&nbsp;&nbsp;Awwab (Smart Namaz Companion)
   </a>
 </h4>
 
@@ -100,6 +102,8 @@ Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and
 
 ### Tech Stack
 
+<img align="right" src="./assets/poses/07_pointing_left.png" width="185" alt="Pointing at tech stack" />
+
 <div align="center">
 
 [![Tech Stack](https://skillicons.dev/icons?i=ts,js,py,dart,cs,cpp,html,css,react,nextjs,vite,tailwind,electron,flutter,fastapi,django,express,nodejs,graphql,postgres,mysql,sqlite,mongodb,redis,prisma,supabase,firebase,docker,kubernetes,nginx,aws,vercel,git,github,linux,postman&perline=12)](https://skillicons.dev)
@@ -128,6 +132,8 @@ Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and
 ### Connect
 
 <div align="center">
+  <img src="./assets/poses/05_pointing_you.png" width="185" alt="Let's connect!" />
+  <br /><br />
   <a href="https://muhammadumerqureshi.vercel.app">
     <img src="./assets/btn-portfolio.svg" alt="Portfolio: muhammadumerqureshi.vercel.app" />
   </a>
