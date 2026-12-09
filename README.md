@@ -68,7 +68,7 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
 
 <h4>
   <a href="https://github.com/maria-khan-khushk/smart_namaz_companion">
-    <img src="./assets/logo-awwab.png" height="28" align="absmiddle" alt="Awwab logo" />&nbsp;&nbsp;Awwab (Smart Namaz Companion)
+    <img src="./assets/logo-awwab.png" height="28" align="absmiddle" alt="Awwab logo" />&nbsp;&nbsp;Awwab 
   </a>
 </h4>
 
