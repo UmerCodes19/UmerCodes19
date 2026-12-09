@@ -7,13 +7,16 @@
 
   <br />
 
-  <img src="./assets/poses/02_peeking.png" width="185" alt="Peeking over terminal" />
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-    <img src="./assets/terminal-light.svg" alt="Terminal summary of Muhammad Umer Qureshi's engineering focus" />
-  </picture>
+  <div align="center">
+    <img src="./assets/poses/02_peeking.png" width="185" alt="Peeking over terminal" />
+  </div>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+      <img src="./assets/terminal-light.svg" alt="Terminal summary of Muhammad Umer Qureshi's engineering focus" />
+    </picture>
+  </div>
 </div>
 
 ---
@@ -102,11 +105,19 @@ Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and
 
 ### Tech Stack
 
-<img align="right" src="./assets/poses/07_pointing_left.png" width="185" alt="Pointing at tech stack" />
-
 <div align="center">
-
-[![Tech Stack](https://skillicons.dev/icons?i=ts,js,py,dart,cs,cpp,html,css,react,nextjs,vite,tailwind,electron,flutter,fastapi,django,express,nodejs,graphql,postgres,mysql,sqlite,mongodb,redis,prisma,supabase,firebase,docker,kubernetes,nginx,aws,vercel,git,github,linux,postman&perline=12)](https://skillicons.dev)
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=ts,js,py,dart,cs,cpp,html,css,react,nextjs,vite,tailwind,electron,flutter,fastapi,django,express,nodejs,graphql,postgres,mysql,sqlite,mongodb,redis,prisma,supabase,firebase,docker,kubernetes,nginx,aws,vercel,git,github,linux,postman&perline=9" alt="TypeScript, JavaScript, Python, Dart, C#, C++, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Electron, Flutter, FastAPI, Django, Express, Node.js, GraphQL, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Prisma, Supabase, Firebase, Docker, Kubernetes, Nginx, AWS, Vercel, Git, GitHub, Linux, Postman" />
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <img src="./assets/poses/07_pointing_left.png" width="165" alt="Pointing at tech stack" />
+      </td>
+    </tr>
+  </table>
 
   <p>
     <sub>
