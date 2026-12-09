@@ -19,11 +19,7 @@
 ### Selected Work
 
 <a href="https://github.com/UmerCodes19/OffCourse">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-offcourse-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-offcourse-light.svg" />
-    <img src="./assets/logo-offcourse-light.svg" height="36" alt="OffCourse" />
-  </picture>
+  <img src="./assets/logo-offcourse.svg" height="48" alt="OffCourse" />
 </a>
 
 Local-first digital study journal that ingests PDFs, Word/PowerPoint documents, and web articles into a `better-sqlite3` + `sqlite-vec` vector store managed with Drizzle ORM. Supports cited RAG inquiry, dedicated studio windows for quizzes, `@xyflow/react` mind maps, and Anki `.apkg` export, with Electron `safeStorage`-encrypted provider keys and offline Ollama support.
@@ -36,7 +32,7 @@ Local-first digital study journal that ingests PDFs, Word/PowerPoint documents, 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-querytalk-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/logo-querytalk-light.svg" />
-    <img src="./assets/logo-querytalk-light.svg" height="36" alt="QueryTalk" />
+    <img src="./assets/logo-querytalk-light.svg" height="40" alt="QueryTalk" />
   </picture>
 </a>
 
@@ -46,14 +42,7 @@ Local-first natural-language-to-SQL agent that translates plain-English question
 
 <br /><br />
 
-<a href="https://github.com/UmerCodes19/DeepDive">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-deepdive-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-deepdive-light.svg" />
-    <img src="./assets/logo-deepdive-light.svg" height="36" alt="DeepDive" />
-  </picture>
-</a>
-
+#### [DeepDive](https://github.com/UmerCodes19/DeepDive)
 Grounded research synthesis assistant pairing academic literature search (arXiv, Semantic Scholar) with live web search (Tavily, Serper) to stream cited reports over Server-Sent Events. Enforces server-side search budgets, `RobotsChecker` compliance, per-domain rate limiting, and `sanitize_citations` verification across Gemini, OpenAI, and Ollama.
 
 <sub><code>FastAPI</code> &middot; <code>Next.js 16</code> &middot; <code>TypeScript</code> &middot; <code>SSE</code> &middot; <code>Pydantic</code> &middot; <code>Ollama</code></sub>
@@ -61,11 +50,7 @@ Grounded research synthesis assistant pairing academic literature search (arXiv,
 <br /><br />
 
 <a href="https://github.com/UmerCodes19/Trace">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-trace-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-trace-light.svg" />
-    <img src="./assets/logo-trace-light.svg" height="36" alt="Trace" />
-  </picture>
+  <img src="./assets/logo-trace.png" height="48" alt="Trace" />
 </a>
 
 Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile app, an Express 5 REST API, a Next.js 16 web portal, and a `discord.js` v14 bot. Combines Firebase Authentication, Gemini-assisted item matching, Cloudinary media hosting, Supabase persistence, and QR/`otplib` handover verification. &mdash; [Live Portal](https://trace-landing-omega.vercel.app)
