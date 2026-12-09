@@ -18,28 +18,56 @@
 
 ### Selected Work
 
-#### [OffCourse](https://github.com/UmerCodes19/OffCourse)
+<a href="https://github.com/UmerCodes19/OffCourse">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-offcourse-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-offcourse-light.svg" />
+    <img src="./assets/logo-offcourse-light.svg" height="36" alt="OffCourse" />
+  </picture>
+</a>
+
 Local-first digital study journal that ingests PDFs, Word/PowerPoint documents, and web articles into a `better-sqlite3` + `sqlite-vec` vector store managed with Drizzle ORM. Supports cited RAG inquiry, dedicated studio windows for quizzes, `@xyflow/react` mind maps, and Anki `.apkg` export, with Electron `safeStorage`-encrypted provider keys and offline Ollama support.
 
 <sub><code>Electron 39</code> &middot; <code>React 19</code> &middot; <code>TypeScript</code> &middot; <code>sqlite-vec</code> &middot; <code>Drizzle ORM</code> &middot; <code>Vercel AI SDK</code> &middot; <code>Ollama</code></sub>
 
-<br />
+<br /><br />
 
-#### [QueryTalk](https://github.com/UmerCodes19/QueryTalk)
+<a href="https://github.com/UmerCodes19/QueryTalk">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-querytalk-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-querytalk-light.svg" />
+    <img src="./assets/logo-querytalk-light.svg" height="36" alt="QueryTalk" />
+  </picture>
+</a>
+
 Local-first natural-language-to-SQL agent that translates plain-English questions into validated `SELECT` queries, explains its reasoning, and renders results as sortable tables and Recharts visualizations. Enforces multi-layer read-only guardrails—intent pre-checks, `sqlglot` AST parsing, stacked-statement rejection, `?mode=ro` SQLite, and row/timeout caps—across SQLite, PostgreSQL, and MySQL.
 
 <sub><code>FastAPI</code> &middot; <code>React 19</code> &middot; <code>sqlglot</code> &middot; <code>SQLAlchemy</code> &middot; <code>CodeMirror</code> &middot; <code>Ollama</code> &middot; <code>Docker</code></sub>
 
-<br />
+<br /><br />
 
-#### [DeepDive](https://github.com/UmerCodes19/DeepDive)
+<a href="https://github.com/UmerCodes19/DeepDive">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-deepdive-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-deepdive-light.svg" />
+    <img src="./assets/logo-deepdive-light.svg" height="36" alt="DeepDive" />
+  </picture>
+</a>
+
 Grounded research synthesis assistant pairing academic literature search (arXiv, Semantic Scholar) with live web search (Tavily, Serper) to stream cited reports over Server-Sent Events. Enforces server-side search budgets, `RobotsChecker` compliance, per-domain rate limiting, and `sanitize_citations` verification across Gemini, OpenAI, and Ollama.
 
 <sub><code>FastAPI</code> &middot; <code>Next.js 16</code> &middot; <code>TypeScript</code> &middot; <code>SSE</code> &middot; <code>Pydantic</code> &middot; <code>Ollama</code></sub>
 
-<br />
+<br /><br />
 
-#### [Trace](https://github.com/UmerCodes19/Trace)
+<a href="https://github.com/UmerCodes19/Trace">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-trace-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-trace-light.svg" />
+    <img src="./assets/logo-trace-light.svg" height="36" alt="Trace" />
+  </picture>
+</a>
+
 Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile app, an Express 5 REST API, a Next.js 16 web portal, and a `discord.js` v14 bot. Combines Firebase Authentication, Gemini-assisted item matching, Cloudinary media hosting, Supabase persistence, and QR/`otplib` handover verification. &mdash; [Live Portal](https://trace-landing-omega.vercel.app)
 
 <sub><code>Flutter</code> &middot; <code>Express 5</code> &middot; <code>Next.js 16</code> &middot; <code>Supabase</code> &middot; <code>Firebase</code> &middot; <code>Gemini AI</code></sub>
