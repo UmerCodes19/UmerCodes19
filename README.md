@@ -57,13 +57,8 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
 ### Tech Stack
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,dart,react,nextjs,vite,tailwind,electron,flutter,fastapi,express,postgres,sqlite,supabase,firebase,docker&theme=dark&perline=9" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,dart,react,nextjs,vite,tailwind,electron,flutter,fastapi,express,postgres,sqlite,supabase,firebase,docker&theme=light&perline=9" />
-      <img src="https://skillicons.dev/icons?i=ts,js,py,dart,react,nextjs,vite,tailwind,electron,flutter,fastapi,express,postgres,sqlite,supabase,firebase,docker&theme=light&perline=9" alt="TypeScript, JavaScript, Python, Dart, React, Next.js, Vite, Tailwind CSS, Electron, Flutter, FastAPI, Express, PostgreSQL, SQLite, Supabase, Firebase, Docker" />
-    </picture>
-  </a>
+
+[![Tech Stack](https://skillicons.dev/icons?i=ts,js,py,dart,cs,cpp,html,css,react,nextjs,vite,tailwind,electron,flutter,fastapi,django,express,nodejs,graphql,postgres,mysql,sqlite,mongodb,redis,prisma,supabase,firebase,docker,kubernetes,nginx,aws,vercel,git,github,linux,postman&perline=12)](https://skillicons.dev)
 
   <p>
     <sub>
@@ -78,9 +73,9 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img src="./assets/stats-light.svg" alt="GitHub activity summary and language distribution for UmerCodes19" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+    <img src="./assets/activity-light.svg" alt="GitHub activity summary and language distribution for UmerCodes19" />
   </picture>
 </div>
 
@@ -90,10 +85,11 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
 
 <div align="center">
   <a href="https://muhammadumerqureshi.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-muhammadumerqureshi.vercel.app-FF5C85?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="./assets/btn-portfolio.svg" alt="Portfolio: muhammadumerqureshi.vercel.app" />
   </a>
-  <a href="mailto:umertheking19@gmail.com">
-    <img src="https://img.shields.io/badge/Email-umertheking19%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=FF5C85" alt="Email" />
+  &nbsp;
+  <a href="mailto:umerqureshi.dev@gmail.com">
+    <img src="./assets/btn-email.svg" alt="Email: umerqureshi.dev@gmail.com" />
   </a>
 </div>
 

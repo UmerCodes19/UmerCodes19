@@ -274,7 +274,7 @@ def main() -> None:
 
     for theme_name in ("dark", "light"):
         svg = render_svg(user_data, theme_name, updated_date)
-        out_path = assets_dir / f"stats-{theme_name}.svg"
+        out_path = assets_dir / f"activity-{theme_name}.svg"
         out_path.write_text(svg, encoding="utf-8")
         print(f"Wrote {out_path}")
 
