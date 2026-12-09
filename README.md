@@ -7,10 +7,11 @@
 
   <br />
 
+  <img src="./assets/poses/02_peeking.png" width="185" align="bottom" alt="Peeking over terminal" />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-    <img src="./assets/terminal-light.svg" alt="Terminal summary of Muhammad Umer Qureshi's engineering focus" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-card-light.svg" />
+    <img src="./assets/terminal-card-light.svg" width="760" alt="Terminal summary of Muhammad Umer Qureshi's engineering focus" />
   </picture>
 </div>
 
