@@ -7,7 +7,9 @@
 
   <br />
 
-  <img src="./assets/poses/02_peeking.png" width="185" align="bottom" alt="Peeking over terminal" />
+  <a href="#_">
+    <img src="./assets/poses/02_peeking.png" width="185" align="bottom" alt="Peeking over terminal" />
+  </a>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-card-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-card-light.svg" />
@@ -106,7 +108,9 @@ Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and
     <img src="https://skillicons.dev/icons?i=ts,js,py,dart,cs,cpp,html,css,react,nextjs,vite,tailwind,electron,flutter,fastapi,django,express,nodejs,graphql,postgres,mysql,sqlite,mongodb,redis,prisma,supabase,firebase,docker,kubernetes,nginx,aws,vercel,git,github,linux,postman&perline=9" align="absmiddle" alt="TypeScript, JavaScript, Python, Dart, C#, C++, HTML, CSS, React, Next.js, Vite, Tailwind CSS, Electron, Flutter, FastAPI, Django, Express, Node.js, GraphQL, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Prisma, Supabase, Firebase, Docker, Kubernetes, Nginx, AWS, Vercel, Git, GitHub, Linux, Postman" />
   </a>
   &nbsp;&nbsp;
-  <img src="./assets/poses/07_pointing_left.png" width="165" align="absmiddle" alt="Pointing at tech stack" />
+  <a href="#_">
+    <img src="./assets/poses/07_pointing_left.png" width="165" align="absmiddle" alt="Pointing at tech stack" />
+  </a>
 
   <p>
     <sub>
@@ -132,7 +136,9 @@ Atmospheric, mood-driven productivity workspace pairing a Firebase Firestore and
 ### Connect
 
 <div align="center">
-  <img src="./assets/poses/10_envelope.png" width="185" alt="Let's connect!" />
+  <a href="./assets/Muhammad_Umer_Qureshi_-_CV.pdf">
+    <img src="./assets/poses/10_envelope.png" width="185" alt="View my resume" />
+  </a>
   <br /><br />
   <a href="https://muhammadumerqureshi.vercel.app">
     <img src="./assets/btn-portfolio.svg" alt="Portfolio: muhammadumerqureshi.vercel.app" />
