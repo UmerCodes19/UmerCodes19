@@ -1,35 +1,20 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-light.svg" alt="Muhammad Umer Qureshi — Software Engineer: Full-Stack Systems, Backend Engineering &amp; Local-First AI" />
-  </picture>
-
-  <p>
-    <a href="https://muhammadumerqureshi.vercel.app">Portfolio</a>
-    &nbsp;&middot;&nbsp;
-    <a href="mailto:umertheking19@gmail.com">umertheking19@gmail.com</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://github.com/UmerCodes19?tab=repositories">Repositories</a>
-  </p>
-</div>
-
-<br />
-
-I design and build full-stack web applications, backend APIs, cross-platform desktop and mobile software, and **local-first AI systems** with a focus on clean database architecture, predictable APIs, and practical privacy.
-
-- **Full-Stack &amp; Backend Engineering** — Designing REST and SSE services, relational schemas, and responsive interfaces with FastAPI, Express, Next.js, and React.
-- **Local-First AI &amp; RAG** — Building on-device retrieval pipelines (`sqlite-vec`), local inference workflows (Ollama), speech-to-text sidecars (`openai-whisper`), and read-only NL-to-SQL agents (`sqlglot`).
-- **Agents, Automation &amp; Tooling** — Shipping grounded research pipelines, citation verification, and structured LLM orchestration.
-- **Desktop &amp; Cross-Platform Apps** — Delivering native-feeling tools in Electron, Flutter, and C# WPF.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C85&height=120&section=header" alt="Waving header banner" />
 
 <div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=26&duration=3800&pause=800&color=FF5C85&center=true&vCenter=true&width=540&lines=Hey%2C+I'm+Muhammad+Umer+Qureshi;Full-Stack+%26+Backend+Engineer;Building+Local-First+AI+Systems" alt="Muhammad Umer Qureshi — Full-Stack &amp; Backend Engineer, Building Local-First AI Systems" />
+  </a>
+
+  <br />
+
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-light.svg" alt="" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+    <img src="./assets/terminal-light.svg" alt="Terminal summary of Muhammad Umer Qureshi's engineering focus" />
   </picture>
 </div>
+
+---
 
 ### Selected Work
 
@@ -59,13 +44,7 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
 
 <sub><code>Flutter</code> &middot; <code>Express 5</code> &middot; <code>Next.js 16</code> &middot; <code>Supabase</code> &middot; <code>Firebase</code> &middot; <code>Gemini AI</code></sub>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-light.svg" alt="" />
-  </picture>
-</div>
+---
 
 ### Additional Systems
 
@@ -73,28 +52,27 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
 - **[MaiRA](https://github.com/UmerCodes19/MaiRA)** — Browser AI companion rendering Live2D Cubism models with PixiJS (`pixi-live2d-display`), Three.js/Vanta backdrops, Puter.js neural TTS with Web Audio `AnalyserNode` lip-sync, and OpenRouter chat. &mdash; [Live Demo](https://maira-sigma.vercel.app)
 - **[RahnumAI](https://github.com/UmerCodes19/RahnumAI)** — React 19 + Vite frontend (`rahnumai/`) for an AI-powered LMS and academic portal, featuring role-based dashboards, ApexCharts/Recharts analytics, Three.js/GSAP visuals, and a built-in mock API alongside a Django REST client.
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-light.svg" alt="" />
-  </picture>
-</div>
+---
 
-### Core Stack
-
-- **Languages** &mdash; TypeScript, JavaScript, Python, Dart, SQL
-- **Frontend &amp; Apps** &mdash; React 19, Next.js 16, Vite, Tailwind CSS v4, Electron, Flutter
-- **Backend &amp; Data** &mdash; FastAPI, Express 5, SQLAlchemy, Drizzle ORM, PostgreSQL, SQLite (`sqlite-vec`), Supabase, Firebase, Docker
-- **AI &amp; Tooling** &mdash; Ollama, Vercel AI SDK, OpenAI / Gemini / OpenRouter APIs, `openai-whisper`, `sqlglot`, SSE
+### Tech Stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-light.svg" alt="" />
-  </picture>
+  <a href="https://skillicons.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,dart,react,nextjs,vite,tailwind,electron,flutter,fastapi,express,postgres,sqlite,supabase,firebase,docker&theme=dark&perline=9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,dart,react,nextjs,vite,tailwind,electron,flutter,fastapi,express,postgres,sqlite,supabase,firebase,docker&theme=light&perline=9" />
+      <img src="https://skillicons.dev/icons?i=ts,js,py,dart,react,nextjs,vite,tailwind,electron,flutter,fastapi,express,postgres,sqlite,supabase,firebase,docker&theme=light&perline=9" alt="TypeScript, JavaScript, Python, Dart, React, Next.js, Vite, Tailwind CSS, Electron, Flutter, FastAPI, Express, PostgreSQL, SQLite, Supabase, Firebase, Docker" />
+    </picture>
+  </a>
+
+  <p>
+    <sub>
+      <strong>AI &amp; Tooling:</strong> Ollama &middot; Vercel AI SDK &middot; OpenAI / Gemini / OpenRouter &middot; <code>openai-whisper</code> &middot; <code>sqlglot</code> &middot; <code>sqlite-vec</code> &middot; SSE
+    </sub>
+  </p>
 </div>
+
+---
 
 ### Activity &amp; Languages
 
@@ -106,12 +84,17 @@ Campus Lost &amp; Found ecosystem for Bahria University uniting a Flutter mobile
   </picture>
 </div>
 
-<br />
+---
+
+### Connect
 
 <div align="center">
-  <sub>
-    Muhammad Umer Qureshi &middot;
-    <a href="https://muhammadumerqureshi.vercel.app">muhammadumerqureshi.vercel.app</a> &middot;
-    <a href="mailto:umertheking19@gmail.com">umertheking19@gmail.com</a>
-  </sub>
+  <a href="https://muhammadumerqureshi.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-muhammadumerqureshi.vercel.app-FF5C85?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:umertheking19@gmail.com">
+    <img src="https://img.shields.io/badge/Email-umertheking19%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=FF5C85" alt="Email" />
+  </a>
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C85&height=100&section=footer" alt="Waving footer banner" />

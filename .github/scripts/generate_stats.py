@@ -51,23 +51,23 @@ query($login: String!) {
 THEMES = {
     "dark": {
         "bg_start": "#0D1117",
-        "bg_end": "#131922",
+        "bg_end": "#161B22",
         "border": "#30363D",
         "text_primary": "#F0F6FC",
         "text_secondary": "#9DA7B3",
         "text_muted": "#8B949E",
-        "accent": "#6E8EFB",
+        "accent": "#FF5C85",
         "levels": {
-            "NONE": "#161B22",
-            "FIRST_QUARTILE": "#25345E",
-            "SECOND_QUARTILE": "#3B5399",
-            "THIRD_QUARTILE": "#5270CC",
-            "FOURTH_QUARTILE": "#6E8EFB",
+            "NONE": "#1B2028",
+            "FIRST_QUARTILE": "#4D2030",
+            "SECOND_QUARTILE": "#852D4B",
+            "THIRD_QUARTILE": "#C4416A",
+            "FOURTH_QUARTILE": "#FF5C85",
         },
         "lang_palette": [
-            "#6E8EFB",
-            "#9BB1FC",
-            "#4C69C4",
+            "#FF5C85",
+            "#FF8FA8",
+            "#C93860",
             "#8B949E",
             "#6E7681",
             "#484F58",
@@ -75,23 +75,23 @@ THEMES = {
     },
     "light": {
         "bg_start": "#FFFFFF",
-        "bg_end": "#F6F8FA",
-        "border": "#D0D7DE",
+        "bg_end": "#FFF7F9",
+        "border": "#E5D0D6",
         "text_primary": "#1F2328",
         "text_secondary": "#424A53",
         "text_muted": "#59636E",
-        "accent": "#2B59C3",
+        "accent": "#E03E68",
         "levels": {
-            "NONE": "#EBEDF0",
-            "FIRST_QUARTILE": "#C6D5F5",
-            "SECOND_QUARTILE": "#8EACED",
-            "THIRD_QUARTILE": "#5681DF",
-            "FOURTH_QUARTILE": "#2B59C3",
+            "NONE": "#F2ECEE",
+            "FIRST_QUARTILE": "#FAD4DF",
+            "SECOND_QUARTILE": "#F79EB6",
+            "THIRD_QUARTILE": "#FF5C85",
+            "FOURTH_QUARTILE": "#C93860",
         },
         "lang_palette": [
-            "#2B59C3",
-            "#5681DF",
-            "#1E3F8F",
+            "#FF5C85",
+            "#C93860",
+            "#FF8FA8",
             "#59636E",
             "#8C959F",
             "#AFB8C1",
@@ -162,10 +162,9 @@ def render_svg(user_data: dict, theme_name: str, updated_date: str) -> str:
     total_commits = contrib["totalCommitContributions"]
     total_prs = contrib["totalPullRequestContributions"]
 
-    weeks = cal["weeks"][-26:]  # Last 26 weeks (~6 months)
+    weeks = cal["weeks"][-26:]
     languages = compute_languages(repos["nodes"], limit=6)
 
-    # Build heatmap squares (26 cols x 7 rows)
     heatmap_rects: list[str] = []
     start_x, start_y = 28, 128
     cell, gap = 9, 3.5
@@ -179,7 +178,6 @@ def render_svg(user_data: dict, theme_name: str, updated_date: str) -> str:
                 f'<rect x="{x:.1f}" y="{y:.1f}" width="{cell}" height="{cell}" rx="2" fill="{fill}" />'
             )
 
-    # Build language bar & legend
     bar_x, bar_y, bar_w, bar_h = 436, 70, 336, 8
     lang_bar_rects: list[str] = []
     lang_legend: list[str] = []
@@ -243,7 +241,7 @@ def render_svg(user_data: dict, theme_name: str, updated_date: str) -> str:
   <rect x="0.5" y="0.5" width="799" height="235" rx="10" fill="url(#stats-bg-{theme_name})" stroke="{t['border']}" />
 
   <!-- Left Panel: GitHub Activity -->
-  <text x="28" y="38" fill="{t['text_muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">
+  <text x="28" y="38" fill="{t['accent']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">
     GITHUB ACTIVITY (12M)
   </text>
   {''.join(stats_svg)}
@@ -253,7 +251,7 @@ def render_svg(user_data: dict, theme_name: str, updated_date: str) -> str:
   <line x1="406" y1="24" x2="406" y2="212" stroke="{t['border']}" stroke-width="1" />
 
   <!-- Right Panel: Language Distribution -->
-  <text x="436" y="38" fill="{t['text_muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">
+  <text x="436" y="38" fill="{t['accent']}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">
     LANGUAGE DISTRIBUTION
   </text>
   <g clip-path="url(#lang-bar-clip-{theme_name})">
